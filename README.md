@@ -20,7 +20,16 @@ You can find my cv at [Linkedin](https://www.linkedin.com/in/riccardo-corsi-9675
 
 Exploring Agents with java frameworks based on Spring AI.
 
-I am currently exploring diffusion models and TTS models, for image and audio production. All integrated in Spring Ai apps.
+I am building a simple workflow code agent (`agentic_code_small`) in Spring Boot / Spring Ai, Vue 3 / TS. In the future I wil add graph management with LangGraph4j framework. 
+
+Here is an example of simple frontend:
+
+*This image is output from the app. LLM is `nemotron3.5-lightning-35b-a3b` (Nvidia) run locally in a server with llama.cpp*.
+
+![a feature with agentic_code_small](frontend.png)
+
+
+I am also currently exploring diffusion models and TTS models, for image and audio production. All integrated in Spring Ai apps.
 
 *This image was created by `stable-diffusion-xl` (sdxl) with Spring Ai and Spring OpenaAi interface (ImageModel)*.
 
