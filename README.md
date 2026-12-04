@@ -18,7 +18,12 @@ You can find my cv at [Linkedin](https://www.linkedin.com/in/riccardo-corsi-9675
 
 ## Current Focus
 
-Exploring Agents with java frameworks based on Spring AI.
+Working on a variant of coding challenge #148 *Developer Signal*. In my implementation, I use a Spring Boot backend to make all fetching operations, while Vue/Typescript frontend.
+I m actually at step 1 (Hacker News)
+
+![list of news from HackerNews](news.png)
+
+Exploring *Agents with java frameworks* based on Spring AI.
 
 I am building a simple workflow code agent (`agentic_code_small`) in Spring Boot / Spring Ai, Vue 3 / TS. In the future I wil add graph management with LangGraph4j framework. 
 
